@@ -16,7 +16,7 @@ export const tr: Content = {
     menu: "Menü",
     close: "Kapat",
     home: "Yusuf Ökmen, sayfanın başına dön",
-    other: { label: "EN", full: "English version", href: "/en", lang: "en" },
+    other: { label: "EN", full: "English version", href: "/en/", lang: "en" },
   },
   nav: [
     { label: "Hakkımda", href: "#hakkimda" },

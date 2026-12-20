@@ -26,12 +26,12 @@ const monoExtra = localFont({
 });
 
 export function metadataFor(c: Content): Metadata {
-  const path = c.lang === "tr" ? "/" : "/en";
+  const path = c.lang === "tr" ? "/" : "/en/";
   return {
     metadataBase: new URL(site.url),
     title: c.meta.title,
     description: c.meta.description,
-    alternates: { canonical: path, languages: { tr: "/", en: "/en", "x-default": "/" } },
+    alternates: { canonical: path, languages: { tr: "/", en: "/en/", "x-default": "/" } },
     openGraph: {
       type: "website",
       url: path,

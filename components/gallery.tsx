@@ -67,7 +67,6 @@ export function Gallery({ g }: { g: G }) {
               aria-hidden={k === i ? undefined : true}
               width={it.width}
               height={it.height}
-              quality={90}
               sizes="(min-width: 1240px) 700px, (min-width: 900px) 56vw, 100vw"
               className={k === i ? "on" : undefined}
             />

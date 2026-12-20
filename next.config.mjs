@@ -1,11 +1,12 @@
-// PREVIEW=1 builds a static copy for previewing outside Vercel. Vercel ignores it.
-const preview = process.env.PREVIEW === "1";
+// The site is exported as plain files to out/, which GitHub Pages serves.
 
 /** @type {import('next').NextConfig} */
 const config = {
-  poweredByHeader: false,
-  images: { qualities: [75, 90], unoptimized: preview },
-  ...(preview ? { output: "export", trailingSlash: true } : {}),
+  output: "export",
+  // /en/ is served from en/index.html
+  trailingSlash: true,
+  // GitHub Pages cannot resize images on request; the images in public/ are already compressed WebP
+  images: { unoptimized: true },
 };
 
 export default config;

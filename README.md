@@ -1,6 +1,6 @@
 # Yusuf Ökmen portfolio
 
-A one-page portfolio built with Next.js: Turkish at `/`, English at `/en`.
+A one-page portfolio built with Next.js: Turkish at `/`, English at `/en/`.
 Dark theme with one green accent, Geist and JetBrains Mono fonts, and motion that respects the visitor's "reduce motion" setting.
 
 ## Run it
@@ -46,10 +46,13 @@ To use a real screenshot:
 
 All of this is plain CSS and a little JavaScript, with no animation library.
 
-## Deploy to Vercel
+## Publishing
 
-1. Push this folder to a GitHub repository.
-2. On vercel.com, choose **Add New > Project** and import the repository.
-3. Keep the default settings and select **Deploy**.
+The site lives at https://yusufokmen.github.io and is published by GitHub Pages.
 
-Every push to the main branch updates the live site, and every other branch gets its own preview link.
+- `npm run build` exports the whole site as plain files to `out/`.
+- `.github/workflows/deploy.yml` runs that build and publishes `out/` on every push to `main`.
+  You can follow each run in the repository's **Actions** tab, and start one by hand there with **Run workflow**.
+- In **Settings > Pages**, the source must be **GitHub Actions**.
+
+To use your own domain later, change `url` in `content/site.ts` and add the domain in **Settings > Pages**.
