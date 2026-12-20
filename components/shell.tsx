@@ -53,7 +53,7 @@ const person = {
   sameAs: [site.github, site.linkedin],
   affiliation: { "@type": "CollegeOrUniversity", name: "Karadeniz Teknik Üniversitesi" },
   address: { "@type": "PostalAddress", addressLocality: "Trabzon", addressCountry: "TR" },
-  knowsAbout: ["Data analysis", "Power BI", "SQL", "Python", "React Native", "Gemini API"],
+  knowsAbout: ["Data analysis", "Power BI", "SQL", "Python", "React Native", "Artificial intelligence", "LLM integration"],
 };
 
 export function Shell({ lang, children }: { lang: string; children: ReactNode }) {

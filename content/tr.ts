@@ -26,7 +26,6 @@ export const tr: Content = {
     { label: "İletişim", href: "#iletisim" },
   ],
   hero: {
-    status: "Şubat 2027 için staj arıyorum",
     lead: "Dağınık veriyi temiz modellere, modelleri de anlaşılır raporlara dönüştürüyorum.",
     text: "Karadeniz Teknik Üniversitesi'nde Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim. Python, SQL ve Power BI ile veri analizi yapıyor, React Native ve Node.js ile yapay zekâ destekli uygulamalar geliştiriyorum.",
     primary: "Projelerime göz at",
@@ -63,7 +62,8 @@ export const tr: Content = {
       "Expo",
       "Node.js",
       "Express",
-      "Gemini API",
+      "Yapay zekâ araçları",
+      "LLM entegrasyonu",
       "MySQL",
       "MSSQL",
       "Unreal Engine 5",
@@ -94,7 +94,7 @@ export const tr: Content = {
       {
         icon: "spark",
         title: "Yapay zekâ",
-        text: "Gemini API'yi uygulamalara bağlıyorum; derslerde Python ile makine öğrenmesi modelleri geliştirdim.",
+        text: "Yapay zekâyı iyi kullanıyor, her problem için doğru aracı ve yaklaşımı seçiyorum. Projelerime Gemini API'yi entegre ettim, derslerde Python ile makine öğrenmesi modelleri geliştirdim.",
       },
       {
         icon: "code",
@@ -110,7 +110,7 @@ export const tr: Content = {
     text: "Teknolojiye göre süzebilir, ekran görüntülerini büyütebilirsin.",
     filterLabel: "Teknolojiye göre süz",
     all: "Tümü",
-    filters: ["Python", "SQL", "Power BI", "Gemini API", "React Native", "Node.js", "Unreal Engine 5"],
+    filters: ["Python", "SQL", "Power BI", "Yapay zekâ", "React Native", "Node.js", "Unreal Engine 5"],
     showing: "{n} proje gösteriliyor",
     illustration: "İllüstrasyon",
     featured: {
@@ -186,7 +186,7 @@ export const tr: Content = {
         live: true,
         text: "Tarih derslerinde öğrencilerin Mimar Sinan'la sohbet ettiği, yapay zekâ destekli üç boyutlu bir avatar. Avatar Gemini API ile yanıt veriyor ve sohbet geçmişini hatırlıyor. Projenin TÜBİTAK 2209-A programına kabulünü sağladım; geliştirmesinden sorumluyum.",
         tech: ["Unreal Engine 5", "Blueprint", "Gemini API"],
-        tags: ["Gemini API", "Unreal Engine 5"],
+        tags: ["Yapay zekâ", "Unreal Engine 5"],
         media: {
           kind: "histoscope",
           alt: "İllüstrasyon: mavi kâğıt çizimi tarzında bir cami silueti ve Sinan'a sorulan bir soru",
@@ -199,7 +199,7 @@ export const tr: Content = {
         meta: "Nisan 2026 · ekip projesi",
         text: "Yapay zekâyla gezi planı hazırlayan mobil seyahat uygulaması. Gemini API entegrasyonunu kurdum ve Google Maps özelliklerini ekledim.",
         tech: ["React Native (Expo)", "Node.js", "Express", "MSSQL", "Gemini API"],
-        tags: ["React Native", "Node.js", "SQL", "Gemini API"],
+        tags: ["React Native", "Node.js", "SQL", "Yapay zekâ"],
         media: { kind: "navigo", alt: "İllüstrasyon: haritada dört durağı birleştiren bir rota" },
       },
       {
@@ -304,7 +304,8 @@ export const tr: Content = {
         name: "Mobil, yapay zekâ ve araçlar",
         items: [
           { label: "React Native (Expo)", tag: "React Native" },
-          { label: "Gemini API", tag: "Gemini API" },
+          { label: "Yapay zekâ araçları" },
+          { label: "LLM entegrasyonu", tag: "Yapay zekâ" },
           { label: "Unreal Engine 5", tag: "Unreal Engine 5" },
           { label: "Git" },
           { label: "GitHub" },

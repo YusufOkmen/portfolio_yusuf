@@ -225,17 +225,6 @@ main:focus { outline: none; }
 @keyframes fade-up { from { opacity: 0; transform: translateY(18px); } }
 @keyframes rise { from { transform: translateY(112%); } }
 @keyframes draw-x { from { transform: scaleX(0); } }
-.status {
-  display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px 7px 12px;
-  border: 1px solid var(--line-2); border-radius: 999px; background: rgb(255 255 255 / 0.03);
-  font-size: 14px; color: var(--ink-2);
-  animation: fade-up 0.8s var(--out) both;
-}
-.status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-2); animation: ping 2s ease-out 0.8s 3; }
-@keyframes ping {
-  0% { box-shadow: 0 0 0 0 rgb(74 222 128 / 0.6); }
-  80%, 100% { box-shadow: 0 0 0 10px rgb(74 222 128 / 0); }
-}
 .mast {
   margin-top: clamp(14px, 2.5vh, 26px);
   font-size: clamp(48px, 13.6vw, 196px); font-weight: 700; line-height: 0.92; letter-spacing: -0.055em;

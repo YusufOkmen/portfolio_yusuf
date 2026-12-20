@@ -26,7 +26,6 @@ export const en: Content = {
     { label: "Contact", href: "#contact" },
   ],
   hero: {
-    status: "Looking for an internship in February 2027",
     lead: "I turn messy data into clean models, and models into reports people can read.",
     text: "I'm a final-year Management Information Systems student at Karadeniz Technical University in Türkiye. I analyse data with Python, SQL and Power BI, and build AI-powered apps with React Native and Node.js.",
     primary: "See my projects",
@@ -63,7 +62,8 @@ export const en: Content = {
       "Expo",
       "Node.js",
       "Express",
-      "Gemini API",
+      "AI tools",
+      "LLM integration",
       "MySQL",
       "MSSQL",
       "Unreal Engine 5",
@@ -94,7 +94,7 @@ export const en: Content = {
       {
         icon: "spark",
         title: "AI",
-        text: "I connect the Gemini API to apps, and built machine learning models in Python for coursework.",
+        text: "I'm skilled at using AI and pick the right tool and approach for each problem. I've integrated the Gemini API into my projects and built machine learning models in Python for coursework.",
       },
       {
         icon: "code",
@@ -110,7 +110,7 @@ export const en: Content = {
     text: "Filter by technology and open any screenshot to see it larger.",
     filterLabel: "Filter by technology",
     all: "All",
-    filters: ["Python", "SQL", "Power BI", "Gemini API", "React Native", "Node.js", "Unreal Engine 5"],
+    filters: ["Python", "SQL", "Power BI", "AI", "React Native", "Node.js", "Unreal Engine 5"],
     showing: "Showing {n} projects",
     illustration: "Illustration",
     featured: {
@@ -186,7 +186,7 @@ export const en: Content = {
         live: true,
         text: "An AI-driven 3D avatar that lets students talk to the Ottoman architect Mimar Sinan in history lessons. The avatar answers through the Gemini API and remembers the conversation. I secured the project's acceptance to TÜBİTAK's 2209-A programme and lead its development.",
         tech: ["Unreal Engine 5", "Blueprint", "Gemini API"],
-        tags: ["Gemini API", "Unreal Engine 5"],
+        tags: ["AI", "Unreal Engine 5"],
         media: {
           kind: "histoscope",
           alt: "Illustration: a mosque drawn in blueprint style and a question asked to Sinan",
@@ -199,7 +199,7 @@ export const en: Content = {
         meta: "April 2026 · team project",
         text: "A mobile travel app that plans trips with AI. I integrated the Gemini API and added the Google Maps features.",
         tech: ["React Native (Expo)", "Node.js", "Express", "MSSQL", "Gemini API"],
-        tags: ["React Native", "Node.js", "SQL", "Gemini API"],
+        tags: ["React Native", "Node.js", "SQL", "AI"],
         media: { kind: "navigo", alt: "Illustration: a route connecting four stops on a map" },
       },
       {
@@ -304,7 +304,8 @@ export const en: Content = {
         name: "Mobile, AI and tools",
         items: [
           { label: "React Native (Expo)", tag: "React Native" },
-          { label: "Gemini API", tag: "Gemini API" },
+          { label: "AI tools" },
+          { label: "LLM integration", tag: "AI" },
           { label: "Unreal Engine 5", tag: "Unreal Engine 5" },
           { label: "Git" },
           { label: "GitHub" },

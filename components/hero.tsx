@@ -9,11 +9,6 @@ export function Hero({ c }: { c: Content }) {
   return (
     <section className="hero" id="top" aria-labelledby="hero-title">
       <div className="wrap">
-        <p className="status">
-          <span className="status-dot" aria-hidden="true" />
-          {c.hero.status}
-        </p>
-
         <h1 id="hero-title" className="mast">
           <span className="sr">{site.name}</span>
           <span className="mast-line" aria-hidden="true">

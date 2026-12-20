@@ -50,7 +50,6 @@ export type Content = {
   };
   nav: Link[];
   hero: {
-    status: string;
     lead: string;
     text: string;
     primary: string;
