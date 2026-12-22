@@ -25,7 +25,18 @@ export const en: Content = {
     { label: "Skills", href: "#skills" },
     { label: "Contact", href: "#contact" },
   ],
-  cv: { label: "Download CV", file: "PDF, in Turkish", full: "Download CV (PDF, in Turkish)" },
+  cv: {
+    label: "Download CV",
+    file: "English or Turkish",
+    full: "Download CV: English or Turkish",
+    title: "Which CV would you like?",
+    text: "The version you pick downloads as a PDF.",
+    close: "Close",
+    options: [
+      { lang: "en", name: "English", note: "PDF, 1 page" },
+      { lang: "tr", name: "Turkish", note: "PDF, 1 page" },
+    ],
+  },
   hero: {
     lead: "I turn messy data into clean models, and models into reports people can read.",
     text: "I'm a final-year Management Information Systems student at Karadeniz Technical University in Türkiye. I analyse data with Python, SQL and Power BI, and build AI-powered apps with React Native and Node.js.",

@@ -7,9 +7,9 @@ import { ArrowUpRight, Check, Copy, Download, FileText, GitHub, LinkedIn, Mail }
 
 const ICONS = { GitHub: <GitHub size={20} />, LinkedIn: <LinkedIn size={20} /> };
 
-type Props = { k: Content["contact"]; cv: Content["cv"]; email: string; locale: string };
+type Props = { k: Content["contact"]; cv: Content["cv"]; lang: Content["lang"]; email: string; locale: string };
 
-export function Contact({ k, cv, email, locale }: Props) {
+export function Contact({ k, cv, lang, email, locale }: Props) {
   const [copied, setCopied] = useState(false);
   const [time, setTime] = useState("");
   const timer = useRef(0);
@@ -86,7 +86,7 @@ export function Contact({ k, cv, email, locale }: Props) {
               </li>
             ))}
             <li className="c-cv">
-              <a className="c-link c-down" href={site.cv} download aria-label={cv.full}>
+              <a className="c-link c-down" href={site.cv[lang]} download data-cv aria-haspopup="dialog" aria-label={cv.full}>
                 <span className="c-link-ico" aria-hidden="true">
                   <FileText size={20} />
                 </span>

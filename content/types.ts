@@ -49,8 +49,16 @@ export type Content = {
     other: { label: string; full: string; href: string; lang: string };
   };
   nav: Link[];
-  // label: hero button, file: contact card, full: what screen readers hear
-  cv: { label: string; file: string; full: string };
+  // label: hero button, file: contact card, full: what screen readers hear; the rest is the language window
+  cv: {
+    label: string;
+    file: string;
+    full: string;
+    title: string;
+    text: string;
+    close: string;
+    options: { lang: "tr" | "en"; name: string; note: string }[];
+  };
   hero: {
     lead: string;
     text: string;

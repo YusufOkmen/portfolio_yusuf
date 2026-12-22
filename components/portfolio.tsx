@@ -9,6 +9,7 @@ import { Experience } from "./experience";
 import { Skills } from "./skills";
 import { Contact } from "./contact";
 import { Footer } from "./footer";
+import { CvDialog } from "./cv-dialog";
 import { Effects } from "./effects";
 
 export function Portfolio({ c }: { c: Content }) {
@@ -30,9 +31,10 @@ export function Portfolio({ c }: { c: Content }) {
         <Projects p={c.projects} />
         <Experience e={c.experience} />
         <Skills s={c.skills} />
-        <Contact k={c.contact} cv={c.cv} email={site.email} locale={c.locale} />
+        <Contact k={c.contact} cv={c.cv} lang={c.lang} email={site.email} locale={c.locale} />
       </main>
       <Footer f={c.footer} />
+      <CvDialog cv={c.cv} />
       <Effects />
     </>
   );

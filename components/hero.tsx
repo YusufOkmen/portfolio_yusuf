@@ -37,7 +37,7 @@ export function Hero({ c }: { c: Content }) {
               <a className="btn btn-ghost" href={`#${c.contact.id}`}>
                 {c.hero.secondary}
               </a>
-              <a className="btn btn-ghost btn-down" href={site.cv} download aria-label={c.cv.full}>
+              <a className="btn btn-ghost btn-down" href={site.cv[c.lang]} download data-cv aria-haspopup="dialog" aria-label={c.cv.full}>
                 <Download />
                 {c.cv.label}
               </a>

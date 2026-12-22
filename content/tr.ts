@@ -25,7 +25,18 @@ export const tr: Content = {
     { label: "Yetkinlikler", href: "#yetkinlikler" },
     { label: "İletişim", href: "#iletisim" },
   ],
-  cv: { label: "CV'mi indir", file: "PDF olarak indir", full: "CV'mi PDF olarak indir" },
+  cv: {
+    label: "CV'mi indir",
+    file: "Türkçe ya da İngilizce",
+    full: "CV'mi indir: Türkçe ya da İngilizce",
+    title: "CV'yi hangi dilde istersin?",
+    text: "Seçtiğin sürüm PDF olarak iner.",
+    close: "Kapat",
+    options: [
+      { lang: "tr", name: "Türkçe", note: "PDF, 1 sayfa" },
+      { lang: "en", name: "İngilizce", note: "PDF, 1 sayfa" },
+    ],
+  },
   hero: {
     lead: "Dağınık veriyi temiz modellere, modelleri de anlaşılır raporlara dönüştürüyorum.",
     text: "Karadeniz Teknik Üniversitesi'nde Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim. Python, SQL ve Power BI ile veri analizi yapıyor, React Native ve Node.js ile yapay zekâ destekli uygulamalar geliştiriyorum.",
