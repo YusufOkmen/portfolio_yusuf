@@ -25,6 +25,7 @@ export const en: Content = {
     { label: "Skills", href: "#skills" },
     { label: "Contact", href: "#contact" },
   ],
+  cv: { label: "Download CV", file: "PDF, in Turkish", full: "Download CV (PDF, in Turkish)" },
   hero: {
     lead: "I turn messy data into clean models, and models into reports people can read.",
     text: "I'm a final-year Management Information Systems student at Karadeniz Technical University in Türkiye. I analyse data with Python, SQL and Power BI, and build AI-powered apps with React Native and Node.js.",
@@ -334,5 +335,5 @@ export const en: Content = {
       { label: "LinkedIn", handle: "in/yusuf-okmen", href: site.linkedin },
     ],
   },
-  footer: { built: "Built with Next.js, hosted on Vercel.", top: "Back to top" },
+  footer: { built: "Built with Next.js, hosted on GitHub Pages.", top: "Back to top" },
 };

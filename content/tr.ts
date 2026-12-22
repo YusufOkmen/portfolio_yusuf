@@ -25,6 +25,7 @@ export const tr: Content = {
     { label: "Yetkinlikler", href: "#yetkinlikler" },
     { label: "İletişim", href: "#iletisim" },
   ],
+  cv: { label: "CV'mi indir", file: "PDF olarak indir", full: "CV'mi PDF olarak indir" },
   hero: {
     lead: "Dağınık veriyi temiz modellere, modelleri de anlaşılır raporlara dönüştürüyorum.",
     text: "Karadeniz Teknik Üniversitesi'nde Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim. Python, SQL ve Power BI ile veri analizi yapıyor, React Native ve Node.js ile yapay zekâ destekli uygulamalar geliştiriyorum.",
@@ -334,5 +335,5 @@ export const tr: Content = {
       { label: "LinkedIn", handle: "in/yusuf-okmen", href: site.linkedin },
     ],
   },
-  footer: { built: "Next.js ile kodlandı, Vercel'de yayında.", top: "Başa dön" },
+  footer: { built: "Next.js ile kodlandı, GitHub Pages'te yayında.", top: "Başa dön" },
 };

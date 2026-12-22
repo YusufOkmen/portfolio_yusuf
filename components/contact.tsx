@@ -2,11 +2,14 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { Content } from "../content/types";
-import { ArrowUpRight, Check, Copy, GitHub, LinkedIn, Mail } from "./icons";
+import { site } from "../content/site";
+import { ArrowUpRight, Check, Copy, Download, FileText, GitHub, LinkedIn, Mail } from "./icons";
 
 const ICONS = { GitHub: <GitHub size={20} />, LinkedIn: <LinkedIn size={20} /> };
 
-export function Contact({ k, email, locale }: { k: Content["contact"]; email: string; locale: string }) {
+type Props = { k: Content["contact"]; cv: Content["cv"]; email: string; locale: string };
+
+export function Contact({ k, cv, email, locale }: Props) {
   const [copied, setCopied] = useState(false);
   const [time, setTime] = useState("");
   const timer = useRef(0);
@@ -82,6 +85,18 @@ export function Contact({ k, email, locale }: { k: Content["contact"]; email: st
                 </a>
               </li>
             ))}
+            <li className="c-cv">
+              <a className="c-link c-down" href={site.cv} download aria-label={cv.full}>
+                <span className="c-link-ico" aria-hidden="true">
+                  <FileText size={20} />
+                </span>
+                <span className="c-link-text">
+                  <small>CV</small>
+                  {cv.file}
+                </span>
+                <Download size={18} />
+              </a>
+            </li>
           </ul>
 
           <p className="clock">

@@ -37,6 +37,16 @@ export const ArrowUp = (p: P) => (
     <path d="M12 19V5M6 11l6-6 6 6" />
   </Svg>
 );
+export const Download = (p: P) => (
+  <Svg {...p}>
+    <path d="M12 4v11M7 10.5l5 5 5-5M5 20h14" />
+  </Svg>
+);
+export const FileText = (p: P) => (
+  <Svg {...p}>
+    <path d="M14 3H7.5A2.5 2.5 0 0 0 5 5.5v13A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5V8zM14 3v5h5M9 13h6M9 17h4" />
+  </Svg>
+);
 export const Copy = (p: P) => (
   <Svg {...p}>
     <rect x="9" y="9" width="11" height="11" rx="2.5" />

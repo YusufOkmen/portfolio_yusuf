@@ -23,6 +23,7 @@ Open http://localhost:3000. Needs Node.js 20.9 or newer.
 | Colours, fonts, spacing and animations | `components/styles.css` |
 | Each section | `components/*.tsx` (hero, about, projects, experience, skills, contact) |
 | Images | `public/projects/` |
+| CV (public copy, no phone number) | `public/Yusuf_Okmen_CV.pdf` |
 | Link preview images | `app/(tr)/opengraph-image.png`, `app/(en)/en/opengraph-image.png` |
 
 Change both language files together so the two pages stay the same.

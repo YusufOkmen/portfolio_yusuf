@@ -2,7 +2,7 @@ import type { CSSProperties } from "react";
 import type { Content } from "../content/types";
 import { site } from "../content/site";
 import { QueryConsole } from "./query-console";
-import { ArrowRight, GitHub, LinkedIn, Mail } from "./icons";
+import { ArrowRight, Download, GitHub, LinkedIn, Mail } from "./icons";
 
 export function Hero({ c }: { c: Content }) {
   let n = 0;
@@ -36,6 +36,10 @@ export function Hero({ c }: { c: Content }) {
               </a>
               <a className="btn btn-ghost" href={`#${c.contact.id}`}>
                 {c.hero.secondary}
+              </a>
+              <a className="btn btn-ghost btn-down" href={site.cv} download aria-label={c.cv.full}>
+                <Download />
+                {c.cv.label}
               </a>
             </div>
             <ul className="socials">

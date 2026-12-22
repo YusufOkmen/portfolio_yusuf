@@ -30,7 +30,7 @@ export function Portfolio({ c }: { c: Content }) {
         <Projects p={c.projects} />
         <Experience e={c.experience} />
         <Skills s={c.skills} />
-        <Contact k={c.contact} email={site.email} locale={c.locale} />
+        <Contact k={c.contact} cv={c.cv} email={site.email} locale={c.locale} />
       </main>
       <Footer f={c.footer} />
       <Effects />
